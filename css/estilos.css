@@ -1,0 +1,171 @@
+:root {
+  --bg: #ffffff;
+  --fg: #333333;
+  --gris: #F2F3F4;
+  --accent: #4682B4;
+
+;
+  --font: 'Quicksand', sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #1f1f1f;
+  --fg: #e0e0e0;
+  --gris: #2a2a2a;
+  --accent: #006400;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--fg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  /* fondo full-screen */
+  background: url('../img/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--accent);
+  color: black;
+  padding: 1rem 2rem;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo-header {
+  width: 40px;
+  height: auto;
+}
+
+.header-brand h1 {
+  font-size: 1.5rem;
+  margin-left: 0.8rem;
+}
+
+#toggle-theme {
+  background: transparent;
+  border: 1px solid black;
+  padding: 0.4rem 0.8rem;
+  color: black;
+  cursor: pointer;
+}
+
+#toggle-theme:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* MAIN: despliega el form hacia la derecha */
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 2rem;
+}
+
+/* Contenedor del formulario alineado a la derecha */
+.contenedor-formulario {
+  max-width: 400px;
+  width: 100%;
+  /* empuja a la derecha si hay espacio */
+  margin-left: auto;
+}
+
+/* Ocultamos el bloque de imagen interior */
+.imagen-formulario {
+  display: none;
+}
+
+/* LEMA (arriba del form) */
+.lema {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+.lema img {
+  width: 120px;
+  height: auto;
+}
+
+/* FORMULARIO */
+.formulario {
+  padding: 2rem;
+  background-color: var(--gris);
+  color: var(--fg);
+}
+
+.texto-formulario h2 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.texto-formulario p {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.input input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 5px;
+  border: none;
+  margin-top: 0.5rem;
+}
+
+.input input[type="submit"] {
+  background-color: var(--accent);
+  color: var(--bg);
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: filter 0.3s;
+}
+
+.input input[type="submit"]:hover {
+  filter: brightness(0.9);
+  cursor: pointer;
+}
+
+.password-olvidada a,
+.Registrar a {
+  display: inline-block;
+  margin: 1rem 0;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.password-olvidada a:hover,
+.Registrar a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background-color: var(--fg);
+  color: var(--bg);
+  padding: 1rem;
+}
